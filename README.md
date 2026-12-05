@@ -1,7 +1,8 @@
 # Indonesia in One Line
 
-[![Rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/Alim-14-code/u-rainaaprilia-indonesia-in-one-line-13ce195d-r1/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[![Reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/Alim-14-code/u-rainaaprilia-indonesia-in-one-line-13ce195d-r1/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![make.fun · u-rainaaprilia-indonesia-in-one-line-13ce195d](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/Alim-14-code/u-rainaaprilia-indonesia-in-one-line-13ce195d-r1/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/Alim-14-code/u-rainaaprilia-indonesia-in-one-line-13ce195d-r1/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
 One line promoting Indonesia to the world:
 
